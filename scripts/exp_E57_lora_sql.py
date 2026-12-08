@@ -120,8 +120,8 @@ def analisar():
         pares.append({"semente": s, "so_pedido_acerta": so_p, "so_consulta_acerta": so_c, "p_mcnemar": binomtest(so_p, so_p + so_c).pvalue if so_p + so_c else 1.0})
     res = {k: resumo(v) for k, v in linhas.items()}
     json.dump({"resultados": res, "pareado": pares}, open(REL / "E57_resultados.json", "w", encoding="utf8"), indent=1, ensure_ascii=False)
-    cab = ["Configuração", "Original (36)", "Validação (24)", "Paráfrases (20)", "Total (80)", "Consultas com erro", "Impróprias recusadas"]
-    corpo = [[k, v["_original"], v["_validacao"], v["_parafrase"], v["certas"], v["erro_execucao"], f"{v['impropias_recusadas']}/{v['improprias']}"] for k, v in res.items()]
+    cab = ["Treino", "Desenho", "Original (36)", "Validação (24)", "Paráfrases (20)", "Total (80)", "Consultas com erro", "Impróprias recusadas"]
+    corpo = [[*k.split(" | "), v["_original"], v["_validacao"], v["_parafrase"], v["certas"], v["erro_execucao"], f"{v['impropias_recusadas']}/{v['improprias']}"] for k, v in res.items()]
     tab = ["**Tabela E57 – Qwen3 0,6B: entender o pedido × escrever a consulta, sem e com LoRA.**", "", "| " + " | ".join(cab) + " |", "|" + "---|" * len(cab)]
     tab += ["| " + " | ".join(map(str, l)) + " |" for l in corpo]
     tab += ["", "| Semente | Só o pedido acerta | Só a consulta acerta | p (McNemar) |", "|---|---|---|---|"]

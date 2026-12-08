@@ -1,7 +1,7 @@
 **Tabela E57 – Qwen3 0,6B: entender o pedido × escrever a consulta, sem e com LoRA.**
 
-| Configuração | Original (36) | Validação (24) | Paráfrases (20) | Total (80) | Consultas com erro | Impróprias recusadas |
-|---|---|---|---|---|---|---|
+| Treino | Desenho | Original (36) | Validação (24) | Paráfrases (20) | Total (80) | Consultas com erro | Impróprias recusadas |
+|---|---|---|---|---|---|---|---|
 | sem treino | entende o pedido (prompt longo) | 18 | 6 | 6 | 30 | 0 | 24/25 |
 | sem treino | escreve a consulta | 0 | 0 | 0 | 0 | 38 | 0/25 |
 | sem treino | escreve a consulta, com regras | 0 | 0 | 0 | 0 | 3 | 24/25 |
