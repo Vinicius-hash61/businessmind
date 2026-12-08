@@ -1,0 +1,19 @@
+{
+  "aba1_intervalo": [
+    "2009-12-01 07:45:00",
+    "2010-12-09 20:01:00"
+  ],
+  "aba2_intervalo": [
+    "2010-12-01 08:26:00",
+    "2011-12-09 12:50:00"
+  ],
+  "aba2_linhas_ate_fim_da_aba1": 22523,
+  "aba1_linhas_desde_inicio_da_aba2": 22523,
+  "aba2_na_janela_com_igual_na_aba1": 22523,
+  "faturamento_dobrado_na_janela": 409210.43,
+  "faturamento_dez_2010_sem_correcao": 1187076.07,
+  "faturamento_dez_2010_corrigido": 777865.64,
+  "faturamento_total_sem_correcao": 20108995.4,
+  "faturamento_total_corrigido": 19699784.97,
+  "pct_do_total_dobrado": 2.03
+}

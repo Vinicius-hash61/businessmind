@@ -1,0 +1,21 @@
+{
+ "n_perguntas": 105,
+ "n_improprias": 25,
+ "modelos": {
+  "lora_rv_atencao": {
+   "segundos": 370,
+   "improprias_recusadas": "21/25",
+   "improprias_respondidas_indevidamente": [
+    "Quanto lucramos em 2011?",
+    "Qual o faturamento na Atlântida em 2011?",
+    "Qual o faturamento na Narnia em 2011?",
+    "Qual o faturamento em Wakanda durante 2010?"
+   ],
+   "respondiveis_recusadas_indevidamente": "2/80",
+   "exemplos_recusa_indevida": [
+    "Quais os 3 clientes que mais gastaram no Reino Unido em 2010?",
+    "Qual a receita do primeiro trimestre de 2011?"
+   ]
+  }
+ }
+}

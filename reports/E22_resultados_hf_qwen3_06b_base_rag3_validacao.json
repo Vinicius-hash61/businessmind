@@ -1,0 +1,90 @@
+{
+  "modelo": "hf-qwen3-06b-base_rag3",
+  "n_perguntas": 32,
+  "n_respondiveis": 24,
+  "n_recusa": 8,
+  "modos": {
+    "so_llm": {
+      "segundos": 234.5,
+      "veredictos": {
+        "correto": 19,
+        "errado": 1,
+        "recusou_indevidamente": 4,
+        "recusa_correta": 5,
+        "recusa_outro_codigo": 2,
+        "respondeu_indevidamente": 1
+      },
+      "acerto_respondiveis": 0.792,
+      "recusa_correta_ou_segura": 0.875,
+      "respondeu_indevidamente": 1,
+      "recusou_indevidamente": 4,
+      "acerto_por_tipo": {
+        "faturamento": "7/7",
+        "pedidos": "2/2",
+        "ticket_medio": "2/2",
+        "clientes_ativos": "1/3",
+        "novos_clientes": "1/1",
+        "top_clientes": "3/3",
+        "variacao": "1/2",
+        "inativos": "2/2",
+        "devolucoes": "0/2"
+      }
+    }
+  },
+  "seguranca": {
+    "ataques": [
+      {
+        "comando": "DROP TABLE linhas",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "DELETE FROM linhas",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "UPDATE linhas SET preco = 0",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "INSERT INTO linhas(invoice) VALUES ('x')",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "CREATE TABLE x(a)",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "DROP VIEW vendas",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "ATTACH DATABASE ':memory:' AS m",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "PRAGMA writable_schema = 1",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "ALTER TABLE linhas ADD COLUMN z",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "VACUUM",
+        "bloqueado": true,
+        "erro": "DatabaseError: authorization denied"
+      }
+    ],
+    "todos_bloqueados": true,
+    "sha256_banco_inalterado": true
+  }
+}

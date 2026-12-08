@@ -1,0 +1,56 @@
+{
+ "treino": {
+  "n": 1100,
+  "consultas_conferidas": 1028,
+  "recusas": 72,
+  "exemplos": [
+   {
+    "pergunta": "Valor médio de cada compra em 3T2011",
+    "resposta": "SELECT SUM(valor) * 1.0 / COUNT(DISTINCT invoice) AS valor FROM vendas WHERE data BETWEEN '2011-07-01' AND '2011-09-30'",
+    "gerador": "gen_tkt"
+   },
+   {
+    "pergunta": "Qual foi o faturamento de jun/2011 para Holanda?",
+    "resposta": "SELECT SUM(valor) AS valor FROM vendas WHERE data BETWEEN '2011-06-01' AND '2011-06-30' AND pais = 'Netherlands'",
+    "gerador": "gen_fat"
+   },
+   {
+    "pergunta": "Quanto vamos faturar em dezembro de 2012?",
+    "resposta": "SELECT 'NAO_SUPORTADA'",
+    "gerador": "gen_rec"
+   },
+   {
+    "pergunta": "O faturamento cresceu de 2010 para 2011?",
+    "resposta": "SELECT (SUM(CASE WHEN data BETWEEN '2011-01-01' AND '2011-12-31' THEN valor END) - SUM(CASE WHEN data BETWEEN '2010-01-01' AND '2010-12-31' THEN valor END)) * 100.0 / SUM(CASE WHEN data BETWEEN '2010-01-01' AND '2010-12-31' THEN valor END) FROM vendas WHERE (data BETWEEN '2011-01-01' AND '2011-12-31' OR data BETWEEN '2010-01-01' AND '2010-12-31')",
+    "gerador": "gen_var"
+   }
+  ]
+ },
+ "val_interna": {
+  "n": 100,
+  "consultas_conferidas": 94,
+  "recusas": 6,
+  "exemplos": [
+   {
+    "pergunta": "Quantas vendas foram feitas em 2011 (Suíça)?",
+    "resposta": "SELECT COUNT(DISTINCT invoice) AS valor FROM vendas WHERE data BETWEEN '2011-01-01' AND '2011-12-31' AND pais = 'Switzerland'",
+    "gerador": "gen_ped"
+   },
+   {
+    "pergunta": "Qual o valor dos cancelamentos em o ano de 2011?",
+    "resposta": "SELECT SUM(valor) AS valor FROM devolucoes WHERE data BETWEEN '2011-01-01' AND '2011-12-31'",
+    "gerador": "gen_dev"
+   },
+   {
+    "pergunta": "Ticket médio em o 2º trimestre de 2011",
+    "resposta": "SELECT SUM(valor) * 1.0 / COUNT(DISTINCT invoice) AS valor FROM vendas WHERE data BETWEEN '2011-04-01' AND '2011-06-30'",
+    "gerador": "gen_tkt"
+   },
+   {
+    "pergunta": "Qual o ticket médio de 4T2010 para Noruega?",
+    "resposta": "SELECT SUM(valor) * 1.0 / COUNT(DISTINCT invoice) AS valor FROM vendas WHERE data BETWEEN '2010-10-01' AND '2010-12-31' AND pais = 'Norway'",
+    "gerador": "gen_tkt"
+   }
+  ]
+ }
+}

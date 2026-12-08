@@ -1,0 +1,238 @@
+{
+ "pares": [
+  {
+   "conjunto": "original",
+   "comparado": "prompt longo (4 exemplos fixos)",
+   "n": 36,
+   "lora": 36,
+   "base": 18,
+   "so_lora": 18,
+   "so_base": 0,
+   "p_mcnemar": 7.62939453125e-06
+  },
+  {
+   "conjunto": "original",
+   "comparado": "prompt curto, 0",
+   "n": 36,
+   "lora": 36,
+   "base": 0,
+   "so_lora": 36,
+   "so_base": 0,
+   "p_mcnemar": 2.9103830456733704e-11
+  },
+  {
+   "conjunto": "original",
+   "comparado": "+1 exemplo",
+   "n": 36,
+   "lora": 36,
+   "base": 18,
+   "so_lora": 18,
+   "so_base": 0,
+   "p_mcnemar": 7.62939453125e-06
+  },
+  {
+   "conjunto": "original",
+   "comparado": "+3 exemplos",
+   "n": 36,
+   "lora": 36,
+   "base": 23,
+   "so_lora": 13,
+   "so_base": 0,
+   "p_mcnemar": 0.000244140625
+  },
+  {
+   "conjunto": "original",
+   "comparado": "+5 exemplos",
+   "n": 36,
+   "lora": 36,
+   "base": 26,
+   "so_lora": 10,
+   "so_base": 0,
+   "p_mcnemar": 0.001953125
+  },
+  {
+   "conjunto": "original",
+   "comparado": "+8 exemplos",
+   "n": 36,
+   "lora": 36,
+   "base": 29,
+   "so_lora": 7,
+   "so_base": 0,
+   "p_mcnemar": 0.015625
+  },
+  {
+   "conjunto": "parafrase",
+   "comparado": "prompt longo (4 exemplos fixos)",
+   "n": 20,
+   "lora": 20,
+   "base": 6,
+   "so_lora": 14,
+   "so_base": 0,
+   "p_mcnemar": 0.0001220703125
+  },
+  {
+   "conjunto": "parafrase",
+   "comparado": "prompt curto, 0",
+   "n": 20,
+   "lora": 20,
+   "base": 0,
+   "so_lora": 20,
+   "so_base": 0,
+   "p_mcnemar": 1.9073486328125e-06
+  },
+  {
+   "conjunto": "parafrase",
+   "comparado": "+1 exemplo",
+   "n": 20,
+   "lora": 20,
+   "base": 8,
+   "so_lora": 12,
+   "so_base": 0,
+   "p_mcnemar": 0.00048828125
+  },
+  {
+   "conjunto": "parafrase",
+   "comparado": "+3 exemplos",
+   "n": 20,
+   "lora": 20,
+   "base": 14,
+   "so_lora": 6,
+   "so_base": 0,
+   "p_mcnemar": 0.03125
+  },
+  {
+   "conjunto": "parafrase",
+   "comparado": "+5 exemplos",
+   "n": 20,
+   "lora": 20,
+   "base": 14,
+   "so_lora": 6,
+   "so_base": 0,
+   "p_mcnemar": 0.03125
+  },
+  {
+   "conjunto": "parafrase",
+   "comparado": "+8 exemplos",
+   "n": 20,
+   "lora": 20,
+   "base": 16,
+   "so_lora": 4,
+   "so_base": 0,
+   "p_mcnemar": 0.125
+  },
+  {
+   "conjunto": "validacao",
+   "comparado": "prompt longo (4 exemplos fixos)",
+   "n": 24,
+   "lora": 24,
+   "base": 6,
+   "so_lora": 18,
+   "so_base": 0,
+   "p_mcnemar": 7.62939453125e-06
+  },
+  {
+   "conjunto": "validacao",
+   "comparado": "prompt curto, 0",
+   "n": 24,
+   "lora": 24,
+   "base": 0,
+   "so_lora": 24,
+   "so_base": 0,
+   "p_mcnemar": 1.1920928955078125e-07
+  },
+  {
+   "conjunto": "validacao",
+   "comparado": "+1 exemplo",
+   "n": 24,
+   "lora": 24,
+   "base": 13,
+   "so_lora": 11,
+   "so_base": 0,
+   "p_mcnemar": 0.0009765625
+  },
+  {
+   "conjunto": "validacao",
+   "comparado": "+3 exemplos",
+   "n": 24,
+   "lora": 24,
+   "base": 19,
+   "so_lora": 5,
+   "so_base": 0,
+   "p_mcnemar": 0.0625
+  },
+  {
+   "conjunto": "validacao",
+   "comparado": "+5 exemplos",
+   "n": 24,
+   "lora": 24,
+   "base": 24,
+   "so_lora": 0,
+   "so_base": 0,
+   "p_mcnemar": 1.0
+  },
+  {
+   "conjunto": "validacao",
+   "comparado": "+8 exemplos",
+   "n": 24,
+   "lora": 24,
+   "base": 22,
+   "so_lora": 2,
+   "so_base": 0,
+   "p_mcnemar": 0.5
+  }
+ ],
+ "por_tipo_5_exemplos": {
+  "faturamento": {
+   "lora": 21,
+   "base_5": 19,
+   "n": 21
+  },
+  "pedidos": {
+   "lora": 9,
+   "base_5": 7,
+   "n": 9
+  },
+  "ticket_medio": {
+   "lora": 9,
+   "base_5": 6,
+   "n": 9
+  },
+  "clientes_ativos": {
+   "lora": 9,
+   "base_5": 6,
+   "n": 9
+  },
+  "novos_clientes": {
+   "lora": 4,
+   "base_5": 4,
+   "n": 4
+  },
+  "top_clientes": {
+   "lora": 8,
+   "base_5": 6,
+   "n": 8
+  },
+  "variacao": {
+   "lora": 7,
+   "base_5": 7,
+   "n": 7
+  },
+  "inativos": {
+   "lora": 7,
+   "base_5": 7,
+   "n": 7
+  },
+  "devolucoes": {
+   "lora": 6,
+   "base_5": 2,
+   "n": 6
+  }
+ },
+ "custo": {
+  "perguntas": 105,
+  "s_por_pergunta_lora": 3.89,
+  "s_por_pergunta_base_5_exemplos": 6.86,
+  "s_treino": 1642,
+  "perguntas_para_compensar_o_treino": 553
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "r": 16,
+ "alpha": 32,
+ "n_modulos": 196,
+ "por_tipo": {
+  "q_proj": {
+   "media_frobenius": 0.2923
+  },
+  "k_proj": {
+   "media_frobenius": 0.2042
+  },
+  "v_proj": {
+   "media_frobenius": 0.1996
+  },
+  "o_proj": {
+   "media_frobenius": 0.2064
+  },
+  "gate_proj": {
+   "media_frobenius": 0.3852
+  },
+  "up_proj": {
+   "media_frobenius": 0.368
+  },
+  "down_proj": {
+   "media_frobenius": 0.2126
+  }
+ }
+}

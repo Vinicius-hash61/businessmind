@@ -1,0 +1,29 @@
+{
+ "perguntas_de_avaliacao": 105,
+ "treino_antes": 1100,
+ "treino_depois": 856,
+ "por_gerador_antes": {
+  "gen_tkt": 131,
+  "gen_fat": 228,
+  "gen_rec": 72,
+  "gen_var": 61,
+  "gen_ped": 152,
+  "gen_top": 124,
+  "gen_dev": 57,
+  "gen_ativ": 145,
+  "gen_novos": 90,
+  "gen_inat": 40
+ },
+ "por_gerador_depois": {
+  "gen_tkt": 102,
+  "gen_fat": 195,
+  "gen_rec": 41,
+  "gen_var": 26,
+  "gen_ped": 138,
+  "gen_top": 117,
+  "gen_dev": 43,
+  "gen_ativ": 103,
+  "gen_novos": 61,
+  "gen_inat": 30
+ }
+}

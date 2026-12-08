@@ -1,0 +1,118 @@
+{
+ "acerto": {
+  "Base 0,6B\nprompt curto": {
+   "validação": 0,
+   "paráfrases": 0,
+   "original": 0
+  },
+  "Base 0,6B\nprompt longo": {
+   "validação": 6,
+   "paráfrases": 6,
+   "original": 18
+  },
+  "Qwen3 1,7B (Ollama)\nprompt longo": {
+   "validação": 21,
+   "paráfrases": 15,
+   "original": 31
+  },
+  "LoRA 0,6B\nprompt curto": {
+   "validação": 24,
+   "paráfrases": 20,
+   "original": 36
+  }
+ },
+ "ic95_acerto": {
+  "Base 0,6B\nprompt curto": {
+   "validação": [
+    0,
+    0.138
+   ],
+   "paráfrases": [
+    0,
+    0.161
+   ],
+   "original": [
+    0,
+    0.096
+   ]
+  },
+  "Base 0,6B\nprompt longo": {
+   "validação": [
+    0.12,
+    0.449
+   ],
+   "paráfrases": [
+    0.145,
+    0.519
+   ],
+   "original": [
+    0.345,
+    0.655
+   ]
+  },
+  "Qwen3 1,7B (Ollama)\nprompt longo": {
+   "validação": [
+    0.69,
+    0.957
+   ],
+   "paráfrases": [
+    0.531,
+    0.888
+   ],
+   "original": [
+    0.713,
+    0.939
+   ]
+  },
+  "LoRA 0,6B\nprompt curto": {
+   "validação": [
+    0.862,
+    1
+   ],
+   "paráfrases": [
+    0.839,
+    1
+   ],
+   "original": [
+    0.904,
+    1
+   ]
+  }
+ },
+ "veredictos_somados": {
+  "Base 0,6B prompt curto": {
+   "correto": 0,
+   "errado": 0,
+   "recusou_indevidamente": 80,
+   "erro_execucao": 0
+  },
+  "Base 0,6B prompt longo": {
+   "correto": 30,
+   "errado": 27,
+   "recusou_indevidamente": 23,
+   "erro_execucao": 0
+  },
+  "Qwen3 1,7B (Ollama) prompt longo": {
+   "correto": 67,
+   "errado": 11,
+   "recusou_indevidamente": 2,
+   "erro_execucao": 0
+  },
+  "LoRA 0,6B prompt curto": {
+   "correto": 80,
+   "errado": 0,
+   "recusou_indevidamente": 0,
+   "erro_execucao": 0
+  }
+ },
+ "segundos_por_pergunta": {
+  "Base 0,6B prompt curto": 10.09,
+  "Base 0,6B prompt longo": 7.94,
+  "Qwen3 1,7B (Ollama) prompt longo": 5.72,
+  "LoRA 0,6B prompt curto": 3.89
+ },
+ "lora_80_de_80_ic95": [
+  0.954,
+  1
+ ]
+}

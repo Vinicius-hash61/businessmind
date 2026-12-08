@@ -1,0 +1,50 @@
+{
+ "n_treino": 1100,
+ "n_val_interna": 100,
+ "por_gerador": {
+  "gen_ped": 166,
+  "gen_dev": 63,
+  "gen_tkt": 138,
+  "gen_ativ": 156,
+  "gen_inat": 44,
+  "gen_fat": 251,
+  "gen_top": 143,
+  "gen_var": 64,
+  "gen_rec": 78,
+  "gen_novos": 97
+ },
+ "descartadas_por_igualar_pergunta_de_avaliacao": 30,
+ "natureza": "sintetico (moldes escritos por nos), rotulo correto por construcao; nao sao perguntas reais de usuarios",
+ "exemplos": [
+  {
+   "pergunta": "Quantas vendas foram feitas em 2011 (Suíça)?",
+   "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011},\"pais\":\"Switzerland\"}",
+   "gerador": "gen_ped"
+  },
+  {
+   "pergunta": "Qual o valor dos cancelamentos em o ano de 2011?",
+   "resposta": "{\"metrica\":\"devolucoes\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011}}",
+   "gerador": "gen_dev"
+  },
+  {
+   "pergunta": "Ticket médio em o 2º trimestre de 2011",
+   "resposta": "{\"metrica\":\"ticket_medio\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2011,\"trimestre\":2}}",
+   "gerador": "gen_tkt"
+  },
+  {
+   "pergunta": "Qual o ticket médio de 4T2010 para Noruega?",
+   "resposta": "{\"metrica\":\"ticket_medio\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2010,\"trimestre\":4},\"pais\":\"Norway\"}",
+   "gerador": "gen_tkt"
+  },
+  {
+   "pergunta": "Quantos clientes distintos compraram em fevereiro 2010 para Espanha?",
+   "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":2},\"pais\":\"Spain\"}",
+   "gerador": "gen_ativ"
+  },
+  {
+   "pergunta": "Clientes inativos há mais de 365 dias",
+   "resposta": "{\"metrica\":\"clientes_inativos\",\"dias_inatividade\":365}",
+   "gerador": "gen_inat"
+  }
+ ]
+}

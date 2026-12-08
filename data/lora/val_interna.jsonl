@@ -1,0 +1,100 @@
+{"pergunta": "Quantas vendas foram feitas em 2011 (Suíça)?", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011},\"pais\":\"Switzerland\"}", "gerador": "gen_ped"}
+{"pergunta": "Qual o valor dos cancelamentos em o ano de 2011?", "resposta": "{\"metrica\":\"devolucoes\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011}}", "gerador": "gen_dev"}
+{"pergunta": "Ticket médio em o 2º trimestre de 2011", "resposta": "{\"metrica\":\"ticket_medio\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2011,\"trimestre\":2}}", "gerador": "gen_tkt"}
+{"pergunta": "Qual o ticket médio de 4T2010 para Noruega?", "resposta": "{\"metrica\":\"ticket_medio\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2010,\"trimestre\":4},\"pais\":\"Norway\"}", "gerador": "gen_tkt"}
+{"pergunta": "Quantos clientes distintos compraram em fevereiro 2010 para Espanha?", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":2},\"pais\":\"Spain\"}", "gerador": "gen_ativ"}
+{"pergunta": "Clientes inativos há mais de 365 dias", "resposta": "{\"metrica\":\"clientes_inativos\",\"dias_inatividade\":365}", "gerador": "gen_inat"}
+{"pergunta": "Qual o ticket médio de maio de 2010?", "resposta": "{\"metrica\":\"ticket_medio\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":5}}", "gerador": "gen_tkt"}
+{"pergunta": "Quantos clientes ativos tivemos em dezembro/2011?", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":12}}", "gerador": "gen_ativ"}
+{"pergunta": "Quantos clientes estão inativos há 120 dias?", "resposta": "{\"metrica\":\"clientes_inativos\",\"dias_inatividade\":120}", "gerador": "gen_inat"}
+{"pergunta": "Receita de abril 2010", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":4}}", "gerador": "gen_fat"}
+{"pergunta": "Top 3 clientes em junho de 2010", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":6},\"top_n\":3}", "gerador": "gen_top"}
+{"pergunta": "Quanto foi devolvido em julho 2010?", "resposta": "{\"metrica\":\"devolucoes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":7}}", "gerador": "gen_dev"}
+{"pergunta": "Qual foi o faturamento de setembro de 2011?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":9}}", "gerador": "gen_fat"}
+{"pergunta": "Qual a variação do faturamento de setembro para outubro de 2011?", "resposta": "{\"metrica\":\"variacao_faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":10},\"comparar_com\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":9}}", "gerador": "gen_var"}
+{"pergunta": "Quanto a loja vendeu em julho de 2010?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":7}}", "gerador": "gen_fat"}
+{"pergunta": "Total de compras realizadas em abr/2011", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":4}}", "gerador": "gen_ped"}
+{"pergunta": "Total de compras realizadas em junho de 2010", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":6}}", "gerador": "gen_ped"}
+{"pergunta": "Os 10 clientes que mais compraram em dezembro/2010 (Itália)", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":12},\"pais\":\"Italy\",\"top_n\":10}", "gerador": "gen_top"}
+{"pergunta": "Qual o lucro de julho/2011?", "resposta": "{\"metrica\":\"nao_suportada\"}", "gerador": "gen_rec"}
+{"pergunta": "Quem são os 5 maiores clientes de set/2010?", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":9},\"top_n\":5}", "gerador": "gen_top"}
+{"pergunta": "Qual o ticket médio de o ano de 2011?", "resposta": "{\"metrica\":\"ticket_medio\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011}}", "gerador": "gen_tkt"}
+{"pergunta": "Quanto faturamos em o ano de 2010 (Austrália)?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2010},\"pais\":\"Australia\"}", "gerador": "gen_fat"}
+{"pergunta": "Número de clientes que fizeram compras em 90 dias recentes", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"ultimos_dias\",\"dias\":90}}", "gerador": "gen_ativ"}
+{"pergunta": "Receita de dezembro 2011, só Itália", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":12},\"pais\":\"Italy\"}", "gerador": "gen_fat"}
+{"pergunta": "Quantos clientes novos tivemos em junho 2011?", "resposta": "{\"metrica\":\"novos_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":6}}", "gerador": "gen_novos"}
+{"pergunta": "Ticket médio em o ano 2011", "resposta": "{\"metrica\":\"ticket_medio\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011}}", "gerador": "gen_tkt"}
+{"pergunta": "Número de novos clientes em o primeiro semestre de 2011", "resposta": "{\"metrica\":\"novos_clientes\",\"periodo\":{\"tipo\":\"intervalo\",\"inicio\":\"2011-01-01\",\"fim\":\"2011-06-30\"}}", "gerador": "gen_novos"}
+{"pergunta": "Quantos funcionários a loja tem?", "resposta": "{\"metrica\":\"nao_suportada\"}", "gerador": "gen_rec"}
+{"pergunta": "Quanto faturamos em out/2010 (Suíça)?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":10},\"pais\":\"Switzerland\"}", "gerador": "gen_fat"}
+{"pergunta": "Quantos clientes fizeram a primeira compra em fevereiro de 2011?", "resposta": "{\"metrica\":\"novos_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":2}}", "gerador": "gen_novos"}
+{"pergunta": "Qual a rentabilidade de fevereiro 2011?", "resposta": "{\"metrica\":\"nao_suportada\"}", "gerador": "gen_rec"}
+{"pergunta": "Receita de fev/2010 para Irlanda", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":2},\"pais\":\"EIRE\"}", "gerador": "gen_fat"}
+{"pergunta": "Quantos clientes começaram a comprar em novembro de 2010?", "resposta": "{\"metrica\":\"novos_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":11}}", "gerador": "gen_novos"}
+{"pergunta": "Total de vendas em junho de 2011", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":6}}", "gerador": "gen_fat"}
+{"pergunta": "Total de vendas em o segundo semestre de 2011", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"intervalo\",\"inicio\":\"2011-07-01\",\"fim\":\"2011-12-31\"}}", "gerador": "gen_fat"}
+{"pergunta": "Número de pedidos em novembro 2010", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":11}}", "gerador": "gen_ped"}
+{"pergunta": "Os 10 clientes que mais compraram em junho/2011", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":6},\"top_n\":10}", "gerador": "gen_top"}
+{"pergunta": "Quantos clientes distintos compraram em o primeiro semestre de 2011?", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"intervalo\",\"inicio\":\"2011-01-01\",\"fim\":\"2011-06-30\"}}", "gerador": "gen_ativ"}
+{"pergunta": "Ranking dos cinco melhores clientes de agosto/2010 (Reino Unido)", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":8},\"pais\":\"United Kingdom\",\"top_n\":5}", "gerador": "gen_top"}
+{"pergunta": "Total de compras realizadas em o ano de 2011", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011}}", "gerador": "gen_ped"}
+{"pergunta": "Quanto o faturamento mudou de julho para agosto de 2010?", "resposta": "{\"metrica\":\"variacao_faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":8},\"comparar_com\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":7}}", "gerador": "gen_var"}
+{"pergunta": "Qual a taxa de conversão do site em dezembro 2010?", "resposta": "{\"metrica\":\"nao_suportada\"}", "gerador": "gen_rec"}
+{"pergunta": "Quantas faturas foram emitidas em 03/06/2011 até 26/06/2011?", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"intervalo\",\"inicio\":\"2011-06-03\",\"fim\":\"2011-06-26\"}}", "gerador": "gen_ped"}
+{"pergunta": "Quantos clientes distintos compraram em 2011?", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011}}", "gerador": "gen_ativ"}
+{"pergunta": "Me diga o faturamento de fev/2010 (Austrália)", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":2},\"pais\":\"Australia\"}", "gerador": "gen_fat"}
+{"pergunta": "Quantas faturas foram emitidas em o período de 10/02/2010 a 16/02/2010?", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"intervalo\",\"inicio\":\"2010-02-10\",\"fim\":\"2010-02-16\"}}", "gerador": "gen_ped"}
+{"pergunta": "Qual a variação do faturamento de julho para agosto de 2011?", "resposta": "{\"metrica\":\"variacao_faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":8},\"comparar_com\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":7}}", "gerador": "gen_var"}
+{"pergunta": "Me diga o faturamento de o primeiro semestre de 2010 para Holanda", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"intervalo\",\"inicio\":\"2010-01-01\",\"fim\":\"2010-06-30\"},\"pais\":\"Netherlands\"}", "gerador": "gen_fat"}
+{"pergunta": "Os 10 clientes que mais compraram em o ano 2011 (Austrália)", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011},\"pais\":\"Australia\",\"top_n\":10}", "gerador": "gen_top"}
+{"pergunta": "Ticket médio em 2011, só Espanha", "resposta": "{\"metrica\":\"ticket_medio\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011},\"pais\":\"Spain\"}", "gerador": "gen_tkt"}
+{"pergunta": "Me diga o faturamento de o ano 2010 para Itália", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2010},\"pais\":\"Italy\"}", "gerador": "gen_fat"}
+{"pergunta": "Quantas faturas foram emitidas em 4T2011 (Noruega)?", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2011,\"trimestre\":4},\"pais\":\"Norway\"}", "gerador": "gen_ped"}
+{"pergunta": "Quanto a loja vendeu em 60 dias recentes?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"ultimos_dias\",\"dias\":60}}", "gerador": "gen_fat"}
+{"pergunta": "Total de compras realizadas em o 1º trimestre de 2011", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2011,\"trimestre\":1}}", "gerador": "gen_ped"}
+{"pergunta": "Ranking dos cinco melhores clientes de o 2º trimestre de 2010", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2010,\"trimestre\":2},\"top_n\":5}", "gerador": "gen_top"}
+{"pergunta": "Quem são os 5 maiores clientes de outubro 2011 para Holanda?", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":10},\"pais\":\"Netherlands\",\"top_n\":5}", "gerador": "gen_top"}
+{"pergunta": "Liste os 10 maiores compradores de o ano de 2011 (Noruega)", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2011},\"pais\":\"Norway\",\"top_n\":10}", "gerador": "gen_top"}
+{"pergunta": "Quanto os clientes devolveram em T2/2010?", "resposta": "{\"metrica\":\"devolucoes\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2010,\"trimestre\":2}}", "gerador": "gen_dev"}
+{"pergunta": "Número de clientes que fizeram compras em dezembro 2011", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":12}}", "gerador": "gen_ativ"}
+{"pergunta": "Número de pedidos em setembro/2011", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":9}}", "gerador": "gen_ped"}
+{"pergunta": "Quanto a loja vendeu em outubro 2010 (Suíça)?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":10},\"pais\":\"Switzerland\"}", "gerador": "gen_fat"}
+{"pergunta": "Quanto os clientes devolveram em setembro de 2011?", "resposta": "{\"metrica\":\"devolucoes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":9}}", "gerador": "gen_dev"}
+{"pergunta": "Liste os 3 maiores compradores de o ano de 2010 (Espanha)", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2010},\"pais\":\"Spain\",\"top_n\":3}", "gerador": "gen_top"}
+{"pergunta": "Top 20 clientes em junho 2011", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":6},\"top_n\":20}", "gerador": "gen_top"}
+{"pergunta": "Receita de T2/2010", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2010,\"trimestre\":2}}", "gerador": "gen_fat"}
+{"pergunta": "Os 5 clientes que mais compraram em o ano de 2010", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2010},\"top_n\":5}", "gerador": "gen_top"}
+{"pergunta": "Total de vendas em o primeiro semestre de 2011", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"intervalo\",\"inicio\":\"2011-01-01\",\"fim\":\"2011-06-30\"}}", "gerador": "gen_fat"}
+{"pergunta": "Quantos clientes compraram em set/2011 para Espanha?", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":9},\"pais\":\"Spain\"}", "gerador": "gen_ativ"}
+{"pergunta": "Quantos clientes compraram o produto 21212 em 2011?", "resposta": "{\"metrica\":\"nao_suportada\"}", "gerador": "gen_rec"}
+{"pergunta": "Qual foi o faturamento de janeiro 2010?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":1}}", "gerador": "gen_fat"}
+{"pergunta": "Quantos clientes começaram a comprar em janeiro/2011?", "resposta": "{\"metrica\":\"novos_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":1}}", "gerador": "gen_novos"}
+{"pergunta": "Ranking dos 20 melhores clientes de 4T2010, só Alemanha", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2010,\"trimestre\":4},\"pais\":\"Germany\",\"top_n\":20}", "gerador": "gen_top"}
+{"pergunta": "Qual foi o faturamento de jan/2011?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":1}}", "gerador": "gen_fat"}
+{"pergunta": "Qual o NPS da loja em 2011?", "resposta": "{\"metrica\":\"nao_suportada\"}", "gerador": "gen_rec"}
+{"pergunta": "Quanto gasta em média cada pedido em janeiro 2010?", "resposta": "{\"metrica\":\"ticket_medio\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":1}}", "gerador": "gen_tkt"}
+{"pergunta": "Quantos clientes compraram em out/2010?", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":10}}", "gerador": "gen_ativ"}
+{"pergunta": "Liste os 5 maiores compradores de outubro 2010 para Espanha", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":10},\"pais\":\"Spain\",\"top_n\":5}", "gerador": "gen_top"}
+{"pergunta": "Quantos clientes estão inativos há 180 dias, só Espanha?", "resposta": "{\"metrica\":\"clientes_inativos\",\"dias_inatividade\":180,\"pais\":\"Spain\"}", "gerador": "gen_inat"}
+{"pergunta": "Quanto a loja vendeu em março 2011?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":3}}", "gerador": "gen_fat"}
+{"pergunta": "Quantos clientes começaram a comprar em o 3º trimestre de 2010?", "resposta": "{\"metrica\":\"novos_clientes\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2010,\"trimestre\":3}}", "gerador": "gen_novos"}
+{"pergunta": "Receita de 2T2010", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2010,\"trimestre\":2}}", "gerador": "gen_fat"}
+{"pergunta": "Quem são os 5 maiores clientes de o terceiro trimestre de 2010?", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2010,\"trimestre\":3},\"top_n\":5}", "gerador": "gen_top"}
+{"pergunta": "Quantos clientes ativos tivemos em janeiro/2010?", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":1}}", "gerador": "gen_ativ"}
+{"pergunta": "Clientes ativos em 30 dias recentes", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"ultimos_dias\",\"dias\":30}}", "gerador": "gen_ativ"}
+{"pergunta": "Quanto a loja vendeu em o ano de 2010 para Austrália?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2010},\"pais\":\"Australia\"}", "gerador": "gen_fat"}
+{"pergunta": "Top 5 clientes em janeiro/2010", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":1},\"top_n\":5}", "gerador": "gen_top"}
+{"pergunta": "Quantos pedidos tivemos em 08/09/2011 até 25/09/2011?", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"intervalo\",\"inicio\":\"2011-09-08\",\"fim\":\"2011-09-25\"}}", "gerador": "gen_ped"}
+{"pergunta": "Quantos clientes estão inativos há 30 dias, só Holanda?", "resposta": "{\"metrica\":\"clientes_inativos\",\"dias_inatividade\":30,\"pais\":\"Netherlands\"}", "gerador": "gen_inat"}
+{"pergunta": "Quantas faturas foram emitidas em 2010 (Espanha)?", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2010},\"pais\":\"Spain\"}", "gerador": "gen_ped"}
+{"pergunta": "Total de compras realizadas em dezembro/2011", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":12}}", "gerador": "gen_ped"}
+{"pergunta": "Quantos clientes compraram em os últimos 45 dias?", "resposta": "{\"metrica\":\"clientes_ativos\",\"periodo\":{\"tipo\":\"ultimos_dias\",\"dias\":45}}", "gerador": "gen_ativ"}
+{"pergunta": "Qual o valor dos cancelamentos em jan/2010?", "resposta": "{\"metrica\":\"devolucoes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":1}}", "gerador": "gen_dev"}
+{"pergunta": "Quanto os clientes devolveram em T4/2011?", "resposta": "{\"metrica\":\"devolucoes\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2011,\"trimestre\":4}}", "gerador": "gen_dev"}
+{"pergunta": "Quantos pedidos tivemos em setembro de 2011 (Irlanda)?", "resposta": "{\"metrica\":\"num_pedidos\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":9},\"pais\":\"EIRE\"}", "gerador": "gen_ped"}
+{"pergunta": "Liste os 5 maiores compradores de 2010", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2010},\"top_n\":5}", "gerador": "gen_top"}
+{"pergunta": "Quantos clientes fizeram a primeira compra em janeiro 2011?", "resposta": "{\"metrica\":\"novos_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2011,\"mes\":1}}", "gerador": "gen_novos"}
+{"pergunta": "Top 20 clientes em 2010", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"ano\",\"ano\":2010},\"top_n\":20}", "gerador": "gen_top"}
+{"pergunta": "Ranking dos dez melhores clientes de maio/2010", "resposta": "{\"metrica\":\"top_clientes\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":5},\"top_n\":10}", "gerador": "gen_top"}
+{"pergunta": "Me diga o faturamento de jan/2010 (Bélgica)", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"mes\",\"ano\":2010,\"mes\":1},\"pais\":\"Belgium\"}", "gerador": "gen_fat"}
+{"pergunta": "Quanto faturamos em o 4º trimestre de 2011?", "resposta": "{\"metrica\":\"faturamento\",\"periodo\":{\"tipo\":\"trimestre\",\"ano\":2011,\"trimestre\":4}}", "gerador": "gen_fat"}

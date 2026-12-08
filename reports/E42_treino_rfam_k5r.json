@@ -1,0 +1,27 @@
+{
+ "partiu_de": "r16fam",
+ "amostra": "gen_var:5,gen_dev:5,gen_inat:5,gen_fat:5,gen_ped:5,gen_tkt:5,gen_ativ:5,gen_novos:5,gen_top:5,gen_rec:5",
+ "seed": 0,
+ "excluidos": [],
+ "base": "Qwen/Qwen3-0.6B",
+ "epocas": 3,
+ "lr": 0.0001,
+ "r": 16,
+ "alpha": 32,
+ "n_treino": 50,
+ "parametros_treinaveis": 10092544,
+ "parametros_total": 606142464,
+ "pct_treinavel": 1.665,
+ "segundos": 351,
+ "loss_val_interna": 0.0118,
+ "curva": [
+  {
+   "epoca": 2,
+   "passo": 10,
+   "loss_media": 0.0257,
+   "s": 150
+  }
+ ],
+ "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+ "vram_pico_gb": 3.22
+}

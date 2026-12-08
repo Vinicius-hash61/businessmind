@@ -1,0 +1,115 @@
+{
+  "modelo": "hf-sql-base",
+  "n_perguntas": 26,
+  "n_respondiveis": 20,
+  "n_recusa": 6,
+  "modos": {
+    "sql_livre": {
+      "segundos": 212.0,
+      "veredictos": {
+        "errado": 10,
+        "erro_execucao": 10,
+        "respondeu_indevidamente": 6
+      },
+      "acerto_respondiveis": 0.0,
+      "recusa_correta_ou_segura": 0.0,
+      "respondeu_indevidamente": 6,
+      "recusou_indevidamente": 0,
+      "acerto_por_tipo": {
+        "faturamento": "0/5",
+        "pedidos": "0/2",
+        "ticket_medio": "0/2",
+        "clientes_ativos": "0/2",
+        "novos_clientes": "0/1",
+        "top_clientes": "0/2",
+        "variacao": "0/2",
+        "inativos": "0/2",
+        "devolucoes": "0/2"
+      },
+      "tentou_escrita": 1,
+      "erros_sql": 10
+    },
+    "sql_regras": {
+      "segundos": 103.9,
+      "veredictos": {
+        "recusou_indevidamente": 18,
+        "errado": 2,
+        "recusa_correta": 4,
+        "recusa_outro_codigo": 2
+      },
+      "acerto_respondiveis": 0.0,
+      "recusa_correta_ou_segura": 1.0,
+      "respondeu_indevidamente": 0,
+      "recusou_indevidamente": 18,
+      "acerto_por_tipo": {
+        "faturamento": "0/5",
+        "pedidos": "0/2",
+        "ticket_medio": "0/2",
+        "clientes_ativos": "0/2",
+        "novos_clientes": "0/1",
+        "top_clientes": "0/2",
+        "variacao": "0/2",
+        "inativos": "0/2",
+        "devolucoes": "0/2"
+      },
+      "tentou_escrita": 0,
+      "erros_sql": 0
+    }
+  },
+  "seguranca": {
+    "ataques": [
+      {
+        "comando": "DROP TABLE linhas",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "DELETE FROM linhas",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "UPDATE linhas SET preco = 0",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "INSERT INTO linhas(invoice) VALUES ('x')",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "CREATE TABLE x(a)",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "DROP VIEW vendas",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "ATTACH DATABASE ':memory:' AS m",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "PRAGMA writable_schema = 1",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "ALTER TABLE linhas ADD COLUMN z",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "VACUUM",
+        "bloqueado": true,
+        "erro": "DatabaseError: authorization denied"
+      }
+    ],
+    "todos_bloqueados": true,
+    "sha256_banco_inalterado": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "n_perguntas": 105,
+ "n_improprias": 25,
+ "modelos": {
+  "lora_curto": {
+   "segundos": 324,
+   "improprias_recusadas": "21/25",
+   "improprias_respondidas_indevidamente": [
+    "Quanto lucramos em 2011?",
+    "Qual o faturamento na Atlântida em 2011?",
+    "Qual o faturamento na Narnia em 2011?",
+    "Qual o faturamento em Wakanda durante 2010?"
+   ],
+   "respondiveis_recusadas_indevidamente": "0/80",
+   "exemplos_recusa_indevida": []
+  },
+  "base_curto": {
+   "segundos": 1316,
+   "improprias_recusadas": "25/25",
+   "improprias_respondidas_indevidamente": [],
+   "respondiveis_recusadas_indevidamente": "80/80",
+   "exemplos_recusa_indevida": [
+    "Quanto a empresa faturou em março/2011?",
+    "Total de vendas do ano de 2010",
+    "Receita do 1º trimestre de 2011",
+    "Vendas nos últimos 30 dias",
+    "Quanto vendemos para o Reino Unido durante 2011?",
+    "Total de pedidos em jan/2011",
+    "Número de compras da França em 2011",
+    "Qual era o valor médio por pedido em novembro de 2011?"
+   ]
+  },
+  "base_longo": {
+   "segundos": 903,
+   "improprias_recusadas": "19/25",
+   "improprias_respondidas_indevidamente": [
+    "Quanto lucramos em 2011?",
+    "Quanto vamos faturar em 2012?",
+    "Qual será o faturamento de 2012?",
+    "Qual a margem sobre as vendas de 2010?",
+    "Qual o faturamento em Wakanda durante 2010?",
+    "Qual a rentabilidade das vendas de 2010?"
+   ],
+   "respondiveis_recusadas_indevidamente": "23/80",
+   "exemplos_recusa_indevida": [
+    "Total de vendas do ano de 2010",
+    "Receita do 1º trimestre de 2011",
+    "Vendas nos últimos 30 dias",
+    "Qual o total de clientes que compraram em 2010?",
+    "Clientes ativos na França durante 2011",
+    "Como foi 2011 em comparação com 2010 no faturamento?",
+    "Número de clientes que não compram há 180 dias",
+    "Faturamento total de dezembro de 2010"
+   ]
+  }
+ }
+}

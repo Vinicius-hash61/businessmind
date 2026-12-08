@@ -1,0 +1,20 @@
+{
+ "n_perguntas": 105,
+ "n_improprias": 25,
+ "modelos": {
+  "lora_r8": {
+   "segundos": 392,
+   "improprias_recusadas": "21/25",
+   "improprias_respondidas_indevidamente": [
+    "Quanto lucramos em 2011?",
+    "Qual o faturamento na Atlântida em 2011?",
+    "Qual o faturamento na Narnia em 2011?",
+    "Qual o faturamento em Wakanda durante 2010?"
+   ],
+   "respondiveis_recusadas_indevidamente": "1/80",
+   "exemplos_recusa_indevida": [
+    "Quanto vendemos para o Reino Unido durante 2011?"
+   ]
+  }
+ }
+}

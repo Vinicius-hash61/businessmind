@@ -1,0 +1,40 @@
+{
+ "variante": "padrao",
+ "partiu_de": "r16fam",
+ "amostra": "gen_var:20,gen_dev:20,gen_inat:20,gen_fat:5,gen_ped:5,gen_tkt:5,gen_ativ:5,gen_novos:5,gen_top:5,gen_rec:5",
+ "seed": 0,
+ "excluidos": [],
+ "base": "Qwen/Qwen3-0.6B",
+ "epocas": 3,
+ "lr": 0.0001,
+ "r": 16,
+ "alpha": 32,
+ "n_treino": 95,
+ "parametros_treinaveis": 10092544,
+ "parametros_total": 606142464,
+ "pct_treinavel": 1.665,
+ "segundos": 558,
+ "loss_val_interna": 0.0105,
+ "curva": [
+  {
+   "epoca": 1,
+   "passo": 10,
+   "loss_media": 0.1041,
+   "s": 139
+  },
+  {
+   "epoca": 2,
+   "passo": 20,
+   "loss_media": 0.0059,
+   "s": 291
+  },
+  {
+   "epoca": 3,
+   "passo": 30,
+   "loss_media": 0.0027,
+   "s": 442
+  }
+ ],
+ "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+ "vram_pico_gb": 3.22
+}

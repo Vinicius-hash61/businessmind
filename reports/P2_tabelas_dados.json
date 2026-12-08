@@ -1,0 +1,109 @@
+{
+ "resumo": [
+  [
+   "Linhas no arquivo original (duas abas)",
+   "1.067.371"
+  ],
+  [
+   "Linhas após remover a sobreposição entre abas",
+   "1.044.848"
+  ],
+  [
+   "Faturas distintas",
+   "53.628"
+  ],
+  [
+   "Produtos (StockCode) distintos",
+   "5.305"
+  ],
+  [
+   "Clientes distintos (com identificação)",
+   "5.942"
+  ],
+  [
+   "Países",
+   "43"
+  ],
+  [
+   "Período",
+   "2009-12-01 a 2011-12-09"
+  ],
+  [
+   "Linhas sem identificação de cliente",
+   "235.287 (22.5%)"
+  ],
+  [
+   "Linhas de cancelamento (fatura iniciada por C)",
+   "19.165 (1.8%)"
+  ],
+  [
+   "Linhas de venda (view `vendas`)",
+   "1.014.945 (97.1%)"
+  ],
+  [
+   "Faturamento de vendas (£)",
+   "19.699.785"
+  ],
+  [
+   "Pedidos de venda",
+   "39.516"
+  ],
+  [
+   "Linhas de devolução (view `devolucoes`)",
+   "17.973"
+  ],
+  [
+   "Valor devolvido (£)",
+   "719.656"
+  ],
+  [
+   "Linhas fora de venda e devolução (taxas, ajustes, preço zero etc.)",
+   "11.930 (1.1%)"
+  ]
+ ],
+ "n_treino": 1100,
+ "familias": {
+  "gen_tkt": 131,
+  "gen_fat": 228,
+  "gen_rec": 72,
+  "gen_var": 61,
+  "gen_ped": 152,
+  "gen_top": 124,
+  "gen_dev": 57,
+  "gen_ativ": 145,
+  "gen_novos": 90,
+  "gen_inat": 40
+ },
+ "metricas": {
+  "ticket_medio": 131,
+  "faturamento": 228,
+  "nao_suportada": 72,
+  "variacao_faturamento": 61,
+  "num_pedidos": 152,
+  "top_clientes": 124,
+  "devolucoes": 57,
+  "clientes_ativos": 145,
+  "novos_clientes": 90,
+  "clientes_inativos": 40
+ },
+ "avaliacao": [
+  [
+   "original",
+   47,
+   36,
+   11
+  ],
+  [
+   "validação",
+   32,
+   24,
+   8
+  ],
+  [
+   "paráfrase",
+   26,
+   20,
+   6
+  ]
+ ]
+}

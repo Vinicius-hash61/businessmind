@@ -1,0 +1,21 @@
+{
+ "n_perguntas": 105,
+ "n_improprias": 25,
+ "modelos": {
+  "lora_r4": {
+   "segundos": 393,
+   "improprias_recusadas": "21/25",
+   "improprias_respondidas_indevidamente": [
+    "Quanto lucramos em 2011?",
+    "Qual o faturamento na Atlântida em 2011?",
+    "Qual o faturamento na Narnia em 2011?",
+    "Qual o faturamento em Wakanda durante 2010?"
+   ],
+   "respondiveis_recusadas_indevidamente": "2/80",
+   "exemplos_recusa_indevida": [
+    "Quanto o faturamento cresceu ou caiu de janeiro para fevereiro de 2011?",
+    "Quanto foi cancelado em março de 2011?"
+   ]
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "resultados": {
+  "sem treino | entende o pedido (prompt longo)": {
+   "certas": 30,
+   "n": 80,
+   "_original": 18,
+   "_validacao": 6,
+   "_parafrase": 6,
+   "erro_execucao": 0,
+   "impropias_recusadas": 24,
+   "improprias": 25
+  },
+  "sem treino | escreve a consulta": {
+   "certas": 0,
+   "n": 80,
+   "_original": 0,
+   "_validacao": 0,
+   "_parafrase": 0,
+   "erro_execucao": 38,
+   "impropias_recusadas": 0,
+   "improprias": 25
+  },
+  "sem treino | escreve a consulta, com regras": {
+   "certas": 0,
+   "n": 80,
+   "_original": 0,
+   "_validacao": 0,
+   "_parafrase": 0,
+   "erro_execucao": 3,
+   "impropias_recusadas": 24,
+   "improprias": 25
+  },
+  "LoRA semente 0 | entende o pedido": {
+   "certas": 80,
+   "n": 80,
+   "_original": 36,
+   "_validacao": 24,
+   "_parafrase": 20,
+   "erro_execucao": 0,
+   "impropias_recusadas": 25,
+   "improprias": 25
+  },
+  "LoRA semente 0 | escreve a consulta": {
+   "certas": 76,
+   "n": 80,
+   "_original": 35,
+   "_validacao": 22,
+   "_parafrase": 19,
+   "erro_execucao": 0,
+   "impropias_recusadas": 14,
+   "improprias": 25
+  },
+  "LoRA semente 1 | entende o pedido": {
+   "certas": 78,
+   "n": 80,
+   "_original": 35,
+   "_validacao": 24,
+   "_parafrase": 19,
+   "erro_execucao": 0,
+   "impropias_recusadas": 25,
+   "improprias": 25
+  },
+  "LoRA semente 1 | escreve a consulta": {
+   "certas": 72,
+   "n": 80,
+   "_original": 33,
+   "_validacao": 21,
+   "_parafrase": 18,
+   "erro_execucao": 0,
+   "impropias_recusadas": 14,
+   "improprias": 25
+  },
+  "LoRA semente 2 | entende o pedido": {
+   "certas": 77,
+   "n": 80,
+   "_original": 34,
+   "_validacao": 24,
+   "_parafrase": 19,
+   "erro_execucao": 0,
+   "impropias_recusadas": 25,
+   "improprias": 25
+  },
+  "LoRA semente 2 | escreve a consulta": {
+   "certas": 66,
+   "n": 80,
+   "_original": 31,
+   "_validacao": 20,
+   "_parafrase": 15,
+   "erro_execucao": 0,
+   "impropias_recusadas": 13,
+   "improprias": 25
+  }
+ },
+ "pareado": [
+  {
+   "semente": 0,
+   "so_pedido_acerta": 4,
+   "so_consulta_acerta": 0,
+   "p_mcnemar": 0.125
+  },
+  {
+   "semente": 1,
+   "so_pedido_acerta": 8,
+   "so_consulta_acerta": 2,
+   "p_mcnemar": 0.109375
+  },
+  {
+   "semente": 2,
+   "so_pedido_acerta": 14,
+   "so_consulta_acerta": 3,
+   "p_mcnemar": 0.012725830078125
+  }
+ ]
+}

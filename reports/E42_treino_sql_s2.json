@@ -1,0 +1,100 @@
+{
+ "variante": "padrao",
+ "partiu_de": null,
+ "amostra": null,
+ "seed": 2,
+ "excluidos": [],
+ "base": "Qwen/Qwen3-0.6B",
+ "epocas": 1,
+ "lr": 0.0002,
+ "r": 16,
+ "alpha": 32,
+ "n_treino": 1100,
+ "parametros_treinaveis": 10092544,
+ "parametros_total": 606142464,
+ "pct_treinavel": 1.665,
+ "segundos": 2827,
+ "loss_val_interna": 0.0156,
+ "curva": [
+  {
+   "epoca": 1,
+   "passo": 10,
+   "loss_media": 0.701,
+   "s": 204
+  },
+  {
+   "epoca": 1,
+   "passo": 20,
+   "loss_media": 0.1651,
+   "s": 390
+  },
+  {
+   "epoca": 1,
+   "passo": 30,
+   "loss_media": 0.089,
+   "s": 588
+  },
+  {
+   "epoca": 1,
+   "passo": 40,
+   "loss_media": 0.0482,
+   "s": 786
+  },
+  {
+   "epoca": 1,
+   "passo": 50,
+   "loss_media": 0.0318,
+   "s": 985
+  },
+  {
+   "epoca": 1,
+   "passo": 60,
+   "loss_media": 0.0185,
+   "s": 1180
+  },
+  {
+   "epoca": 1,
+   "passo": 70,
+   "loss_media": 0.024,
+   "s": 1378
+  },
+  {
+   "epoca": 1,
+   "passo": 80,
+   "loss_media": 0.0092,
+   "s": 1586
+  },
+  {
+   "epoca": 1,
+   "passo": 90,
+   "loss_media": 0.019,
+   "s": 1780
+  },
+  {
+   "epoca": 1,
+   "passo": 100,
+   "loss_media": 0.0101,
+   "s": 1985
+  },
+  {
+   "epoca": 1,
+   "passo": 110,
+   "loss_media": 0.0101,
+   "s": 2181
+  },
+  {
+   "epoca": 1,
+   "passo": 120,
+   "loss_media": 0.007,
+   "s": 2375
+  },
+  {
+   "epoca": 1,
+   "passo": 130,
+   "loss_media": 0.0044,
+   "s": 2571
+  }
+ ],
+ "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+ "vram_pico_gb": 3.61
+}

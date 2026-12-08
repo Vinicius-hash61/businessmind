@@ -1,0 +1,50 @@
+{
+ "original|lora_antigo|todas": {
+  "respondiveis_certas": "36/36",
+  "improprias_recusadas": "11/11"
+ },
+ "original|lora_antigo|sem_molde_repetido_no_treino_antigo": {
+  "respondiveis_certas": "24/24",
+  "improprias_recusadas": "9/9"
+ },
+ "original|lora_sem_moldes|todas": {
+  "respondiveis_certas": "34/36",
+  "improprias_recusadas": "11/11"
+ },
+ "original|lora_sem_moldes|sem_molde_repetido_no_treino_antigo": {
+  "respondiveis_certas": "23/24",
+  "improprias_recusadas": "9/9"
+ },
+ "validacao|lora_antigo|todas": {
+  "respondiveis_certas": "24/24",
+  "improprias_recusadas": "8/8"
+ },
+ "validacao|lora_antigo|sem_molde_repetido_no_treino_antigo": {
+  "respondiveis_certas": "14/14",
+  "improprias_recusadas": "4/4"
+ },
+ "validacao|lora_sem_moldes|todas": {
+  "respondiveis_certas": "23/24",
+  "improprias_recusadas": "8/8"
+ },
+ "validacao|lora_sem_moldes|sem_molde_repetido_no_treino_antigo": {
+  "respondiveis_certas": "13/14",
+  "improprias_recusadas": "4/4"
+ },
+ "parafrase|lora_antigo|todas": {
+  "respondiveis_certas": "20/20",
+  "improprias_recusadas": "6/6"
+ },
+ "parafrase|lora_antigo|sem_molde_repetido_no_treino_antigo": {
+  "respondiveis_certas": "16/16",
+  "improprias_recusadas": "5/5"
+ },
+ "parafrase|lora_sem_moldes|todas": {
+  "respondiveis_certas": "19/20",
+  "improprias_recusadas": "6/6"
+ },
+ "parafrase|lora_sem_moldes|sem_molde_repetido_no_treino_antigo": {
+  "respondiveis_certas": "15/16",
+  "improprias_recusadas": "5/5"
+ }
+}

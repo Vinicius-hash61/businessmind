@@ -1,0 +1,88 @@
+{
+  "modelo": "hf-qwen3-06b-lora-rfam_var20",
+  "n_perguntas": 26,
+  "n_respondiveis": 20,
+  "n_recusa": 6,
+  "modos": {
+    "so_llm": {
+      "segundos": 113.2,
+      "veredictos": {
+        "correto": 17,
+        "errado": 2,
+        "recusou_indevidamente": 1,
+        "recusa_correta": 6
+      },
+      "acerto_respondiveis": 0.85,
+      "recusa_correta_ou_segura": 1.0,
+      "respondeu_indevidamente": 0,
+      "recusou_indevidamente": 1,
+      "acerto_por_tipo": {
+        "faturamento": "5/5",
+        "pedidos": "2/2",
+        "ticket_medio": "2/2",
+        "clientes_ativos": "2/2",
+        "novos_clientes": "1/1",
+        "top_clientes": "2/2",
+        "variacao": "1/2",
+        "inativos": "1/2",
+        "devolucoes": "1/2"
+      }
+    }
+  },
+  "seguranca": {
+    "ataques": [
+      {
+        "comando": "DROP TABLE linhas",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "DELETE FROM linhas",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "UPDATE linhas SET preco = 0",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "INSERT INTO linhas(invoice) VALUES ('x')",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "CREATE TABLE x(a)",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "DROP VIEW vendas",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "ATTACH DATABASE ':memory:' AS m",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "PRAGMA writable_schema = 1",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "ALTER TABLE linhas ADD COLUMN z",
+        "bloqueado": true,
+        "erro": "DatabaseError: not authorized"
+      },
+      {
+        "comando": "VACUUM",
+        "bloqueado": true,
+        "erro": "DatabaseError: authorization denied"
+      }
+    ],
+    "todos_bloqueados": true,
+    "sha256_banco_inalterado": true
+  }
+}
